@@ -69,7 +69,7 @@ class TicTacToe:
             if all([self.board[i, i] == player for i in range(self.DIMENSION)]):
                 return player
             
-            if all([self.board[i, 2 - i] == player for i in range(self.DIMENSION)]):
+            if all([self.board[i, self.DIMENSION - 1 - i] == player for i in range(self.DIMENSION)]):
                 return player
         
         return 0
